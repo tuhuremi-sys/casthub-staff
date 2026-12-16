@@ -5,7 +5,7 @@
 # 保存（Commit）すると数分でワールドに反映されます（反映後に入室した人から有効）。
 
 1 =                     # まめふれんずホストクラブ『MFS』
-2 =                     # TSGirlsBar TranSe（トランセ）
+2 = カズト-Kazuto-                    # TSGirlsBar TranSe（トランセ）
 3 =                     # 花札酒場『こい』
 4 =                     # Trust Me.
 5 =                     # Bar Wisteria
